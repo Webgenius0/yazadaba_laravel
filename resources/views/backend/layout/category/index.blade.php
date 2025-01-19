@@ -1,7 +1,5 @@
 @extends('backend.app')
-
 @section('title', 'Courses List')
-
 @push('style')
     <style>
         .custom-confirm-button {
